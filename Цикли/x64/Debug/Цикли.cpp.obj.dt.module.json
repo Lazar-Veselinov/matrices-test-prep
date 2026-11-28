@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Цикли\\x64\\Debug\\Цикли.obj",
+            "outputs": [
+                "Цикли\\x64\\Debug\\Цикли.cpp.obj.dt.module.json",
+                "Цикли\\x64\\Debug\\Цикли.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
